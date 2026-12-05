@@ -43,6 +43,6 @@ Electricity tariff adjustments affect firms both **directly** (through own elect
 ```text
 Electricity_Tariffs_Study/
 ├── Electricity_Tariffs_Study.ipynb                        # Analytical notebooks for I-O multipliers, pass-through, and charts
-├── SUT_and_IO_By_Divisions_Avg_2018_2023.xlsx             # Input-Output and sectoral reference datasets (if permitted/public)
+├── SUT_and_IO_By_Divisions_Avg_2018_2023.xlsx             # Input-Output and sectoral reference datasets
 ├── outputs/                                               # Summary tables and visualizations
 └── README.md
